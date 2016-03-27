@@ -31,4 +31,8 @@ Download Link: [Devmate - Chrome Webstore](https://chrome.google.com/webstore/de
 
 **Stackoverflow**
 
-Developer loves Stackoverflow, and the most common feature that we want to se 
+Developer loves Stackoverflow, and the most common feature that we want to see is "search".
+
+* You can now search on Stackoverflow by simply highlighting a text and right click on it. An option with "Search Stackoverflow for `highlighted text`" label will come. By selecting this option it will directly take you to the Stackoverflow website.
+
+* You can also search on Stackoverflow from the popup, which emerge by pressing a button on top right corner of your address bar (watch-out Devmate logo). 
