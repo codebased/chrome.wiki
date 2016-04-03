@@ -1,4 +1,27 @@
-# Welcome to Devmate!
+# Browsemate
+### A must have tool for searching within visited links. 
+
+## Features:
+
+**Address bar Search**
+
+* Type "bm" on your Address book with a search string. It will search in URL or a page title available within your opened tabs, bookmarks and visited links in your browser history.
+* You can also select "search _`string`_ in bookmarks" (first option) to open a default chrome bookmark.
+
+**Popup search**
+
+* Just like what you can do with the address bar search using bm short cut. The similar feature is available through a popup window icon. This icon is presented at top right corner of your chrome, next to address bar. 
+
+The address bar search result is limited by the browser. However, the popup search has no limitation. You can also use keyboard arrows to navigate and hit enter to select.
+   
+
+
+Download Link: [Browsemate - Chrome Webstore](https://chrome.google.com/webstore/detail/browsemate/nhmgppiicdkdggmegpbgnahjfjeieenl)
+
+---
+
+# Devmate 
+### A must have tool for software developers
 
 Just like you, I do some tasks again and again. For that I have to fiddle through various options that Google Search provides me. The one simple example is convert unformatted JSON to formatted JSON. 
 
@@ -12,10 +35,6 @@ Download Link: [Devmate - Chrome Webstore](https://chrome.google.com/webstore/de
 
 ## Features: 
 
-**Bookmark**
-
-* Type "dm" on your Address book and search within your bookmarks.
-* Select "search _`string`_ in bookmarks" option to open chrome bookmark.
 
 **Json**
 
@@ -36,3 +55,11 @@ Developer loves Stackoverflow, and the most common feature that we want to see i
 * You can now search on Stackoverflow by simply highlighting a text and right click on it. An option with "Search Stackoverflow for `highlighted text`" label will come. By selecting this option it will directly take you to the Stackoverflow website.
 
 * You can also search on Stackoverflow from the popup, which emerge by pressing a button on top right corner of your address bar (watch-out Devmate logo). 
+
+**Tiny URL**
+
+You can reduce the size of the URL. It is very handy tool. It will automatically fill the current tab URL for your convenience.
+
+
+> Please feel free to drop by your suggestions. In my spare time I will try to incorporate the same and make this extension useful for you.
+
