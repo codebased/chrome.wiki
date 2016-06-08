@@ -17,7 +17,8 @@ The address bar search result is limited by the browser. However, the popup sear
 
 Download Link: [Browsemate - Chrome Webstore](https://chrome.google.com/webstore/detail/browsemate/nhmgppiicdkdggmegpbgnahjfjeieenl)
 
-**Watch this vidoe: **
+
+**Watch Video**
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/hRjTmvT-wVA/0.jpg)](https://www.youtube.com/watch?v=hRjTmvT-wVA&list=PLK2WU1zRHUuu4A41Hu-cTrB3oAE6cNjEL)
 
