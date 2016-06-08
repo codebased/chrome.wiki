@@ -15,8 +15,12 @@
 The address bar search result is limited by the browser. However, the popup search has no limitation. You can also use keyboard arrows to navigate and hit enter to select.
    
 
-
 Download Link: [Browsemate - Chrome Webstore](https://chrome.google.com/webstore/detail/browsemate/nhmgppiicdkdggmegpbgnahjfjeieenl)
+
+Watch online :
+
+<youtube>https://www.youtube.com/watch?v=hRjTmvT-wVA&list=PLK2WU1zRHUuu4A41Hu-cTrB3oAE6cNjEL</youtube>
+
 
 ---
 
@@ -31,8 +35,6 @@ I have came across with such tools, compiling in the form of a Chrome extension 
 
 Download Link: [Devmate - Chrome Webstore](https://chrome.google.com/webstore/detail/devmate/mjcgbomibejpogjbohnmpeeggnkjhfan)
 
-Watch the tutorial video at: 
-https://www.youtube.com/watch?v=hRjTmvT-wVA&list=PLK2WU1zRHUuu4A41Hu-cTrB3oAE6cNjEL
 
 ---
 
