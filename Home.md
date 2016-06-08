@@ -31,6 +31,9 @@ I have came across with such tools, compiling in the form of a Chrome extension 
 
 Download Link: [Devmate - Chrome Webstore](https://chrome.google.com/webstore/detail/devmate/mjcgbomibejpogjbohnmpeeggnkjhfan)
 
+Watch the tutorial video at: 
+https://www.youtube.com/watch?v=hRjTmvT-wVA&list=PLK2WU1zRHUuu4A41Hu-cTrB3oAE6cNjEL
+
 ---
 
 ## Features: 
